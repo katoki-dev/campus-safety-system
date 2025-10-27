@@ -244,9 +244,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- 📧 Email: support@campus-safety-system.com
-- 🐛 Issues: [GitHub Issues](https://github.com/yourusername/campus-safety-system/issues)
-- 📖 Documentation: [Wiki](https://github.com/yourusername/campus-safety-system/wiki)
+- 🐛 Issues: [GitHub Issues](https://github.com/katoki-dev/campus-safety-system/issues)
+- 📖 Documentation: [Wiki](https://github.com/katoki-dev/campus-safety-system/wiki)
 
 ## 🙏 Acknowledgments
 
@@ -262,4 +261,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 *Last Updated: 2024*
 
 [![GitHub stars](https://img.shields.io/github/stars/yourusername/campus-safety-system.svg?style=social&label=Star)](https://github.com/yourusername/campus-safety-system)
+
 [![GitHub forks](https://img.shields.io/github/forks/yourusername/campus-safety-system.svg?style=social&label=Fork)](https://github.com/yourusername/campus-safety-system/fork)
