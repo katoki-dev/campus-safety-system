@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Models (large files)
+models/*.pt
+models/*.onnx
+models/*.pth
+
+# Logs
+logs/
+*.log
+
+# Output files
+output/
+*.jpg
+*.png
+*.avi
+*.mp4
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Environment variables
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Videos (large files)
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Config (if contains sensitive data)
+# config.py  # Uncomment if config contains secrets
+
+# Test files
+test_*.py
+*_test.py
+
+# Documentation builds
+docs/_build/
