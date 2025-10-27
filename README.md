@@ -39,7 +39,7 @@ A comprehensive AI-powered campus safety and surveillance system using computer 
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/campus-safety-system.git
+git clone https://github.com/katoki-dev/campus-safety-system.git
 cd campus-safety-system
 ```
 
@@ -263,3 +263,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 [![GitHub stars](https://img.shields.io/github/stars/yourusername/campus-safety-system.svg?style=social&label=Star)](https://github.com/yourusername/campus-safety-system)
 
 [![GitHub forks](https://img.shields.io/github/forks/yourusername/campus-safety-system.svg?style=social&label=Fork)](https://github.com/yourusername/campus-safety-system/fork)
+
